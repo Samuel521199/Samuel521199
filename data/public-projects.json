@@ -1,16 +1,16 @@
 {
-  "checked_on": "2027-01-01",
-  "collected_at_utc": "2027-01-01 20:03",
+  "checked_on": "2027-01-02",
+  "collected_at_utc": "2027-01-02 06:46",
   "source": "https://api.github.com/users/Samuel521199/repos?type=owner&per_page=100",
   "summary": {
-    "public_repositories": 29,
-    "non_fork_repositories": 18,
+    "public_repositories": 30,
+    "non_fork_repositories": 19,
     "fork_repositories": 11,
     "language_count": 5,
     "primary_languages": {
       "Python": 9,
+      "JavaScript": 3,
       "Go": 2,
-      "JavaScript": 2,
       "TypeScript": 2,
       "Rust": 1
     },
@@ -215,6 +215,20 @@
       "forks_count": 0
     },
     {
+      "name": "LittleBirdEnglishNest",
+      "html_url": "https://github.com/Samuel521199/LittleBirdEnglishNest",
+      "description": null,
+      "language": "JavaScript",
+      "fork": false,
+      "archived": false,
+      "size": 0,
+      "updated_at": "2027-01-02T06:29:15Z",
+      "pushed_at": "2027-01-02T06:33:50Z",
+      "default_branch": "main",
+      "stargazers_count": 0,
+      "forks_count": 0
+    },
+    {
       "name": "mem0",
       "html_url": "https://github.com/Samuel521199/mem0",
       "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
@@ -291,9 +305,9 @@
       "language": "Python",
       "fork": false,
       "archived": false,
-      "size": 9799,
+      "size": 9804,
       "updated_at": "2026-11-23T23:36:38Z",
-      "pushed_at": "2027-01-01T07:14:53Z",
+      "pushed_at": "2027-01-01T20:03:19Z",
       "default_branch": "main",
       "stargazers_count": 0,
       "forks_count": 0
